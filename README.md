@@ -11,3 +11,7 @@ Each topic is one file in `packs/`. One question per line:
 - Add new questions at the end of a file, so old challenge codes keep working.
 - For a new topic, give it an unused one-letter `id`, then list the file in `index.html` and `sw.js`.
 - Raise `V` in `sw.js` on every release, or phones keep the old version.
+
+## Shared results
+
+Players are asked once. Only after a yes, finished rounds go to a private Google Form as nickname, random device code, game, score and answers. `g05+` means question 6 of pack `g` was right, `-` means wrong (the two characters after the letter are the line number from 0, in base 36). Results never go in this repo.

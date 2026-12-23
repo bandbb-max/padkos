@@ -49,5 +49,5 @@ input[type=text],textarea{width:100%;border:2px solid var(--line);border-radius:
 <script src="packs/tech.js"></script><script src="packs/books.js"></script><script src="packs/ent.js"></script>
 <script src="packs/history.js"></script><script src="packs/sport.js"></script><script src="packs/world.js"></script>
 <script src="puzzles.js"></script><script src="game.js"></script>
-<script>if("serviceWorker"in navigator&&/github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+<script>if("serviceWorker"in navigator&&/github\.io$|^localhost$/.test(location.hostname)){const had=navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&document.querySelector(".tin"))location.reload()});navigator.serviceWorker.register("sw.js").catch(()=>{})}</script>
 </body></html>

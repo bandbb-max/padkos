@@ -1,5 +1,5 @@
 // Everything is saved on the phone on first visit. Bump V on every release so phones fetch the new files.
-const V='padkos-1';
+const V='padkos-2';
 const FILES=['./','index.html','game.js','puzzles.js','manifest.webmanifest','icon-192.png','icon-512.png',...['earth','ocean','sa','tech','books','ent','history','sport','world'].map(p=>`packs/${p}.js`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('padkos-')&&x!==V&&x!=='padkos-fonts').map(x=>caches.delete(x)))).then(()=>clients.claim())));

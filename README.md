@@ -15,3 +15,5 @@ Each topic is one file in `packs/`. One question per line:
 ## Shared results
 
 Players are asked once. Only after a yes, finished rounds go to a private Google Form as nickname, random device code, game, score and answers. `g05+` means question 6 of pack `g` was right, `-` means wrong (the two characters after the letter are the line number from 0, in base 36). Results never go in this repo.
+
+A link ending in `#t-w` opens trivia with only pack `w` selected. Works for any pack letter.

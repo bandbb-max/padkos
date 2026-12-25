@@ -63,12 +63,12 @@ const newQ=id=>{D.seen[id]=(D.seen[id]||0)+1;save();return{id,o:shuf(Q[id].o),hi
 const PT={1:100,2:150,3:200};
 function start(mode,ids){const s={v:'quiz',mode,ids:ids||[],given:!!ids,n:0,score:0,right:0,run:0,used:[],left:90};nextQ(s);go(s)}
 function nextQ(s){let id;
-  if(s.mode==='party'){const p=s.players[s.turn],w=s.k===2;const rest=ALL.map(x=>x.id).filter(x=>!p.fav.includes(x));id=pick(!w&&p.fav.length?p.fav:rest.length?rest:p.fav,[1,1.6,2.6][p.lvl],s.used)}
-  else id=s.given?s.ids[s.n]:pick(topics(),D.rating,s.used);
+  if(s.mode==='party'){const p=s.players[s.turn],w=s.k===2&&s.wild;const rest=ALL.map(x=>x.id).filter(x=>!p.fav.includes(x));id=pick(!w&&p.fav.length?p.fav:rest.length?rest:p.fav,[1,1.6,2.6][p.lvl],s.used)}
+  else id=s.given?s.ids[s.n]:pick(topics(),D.rating+(Math.random()-.45)*3,s.used);
   s.used.push(id);s.cur=newQ(id)}
 V.quiz=()=>{const c=S.cur,q=Q[c.id],p=S.mode==='party'?S.players[S.turn]:null,blz=S.mode==='blitz';
 return `${top(p?esc(p.name):blz?`<span id="clock">${Math.ceil(S.left)} s</span>`:`${S.n+1} of 10`,p?p.score:S.score)}<div class="card"><div class="bar"><i id="fill" style="width:${p?(S.k+1)/3*100:blz?S.left/90*100:(S.n+1)*10}%"></i></div>
-<div class="row sp soft"><b>${esc(BY[q.pack].name)}${p&&S.k===2&&p.fav.length?' (wildcard)':''}</b><span>${['','Easy','Medium','Hard'][q.d]}</span></div><p class="q">${esc(q.q)}</p>
+<div class="row sp soft"><b>${esc(BY[q.pack].name)}${p&&S.wild&&S.k===2&&p.fav.length?' (wildcard)':''}</b><span>${['','Easy','Medium','Hard'][q.d]}</span></div><p class="q">${esc(q.q)}</p>
 <div class="stack">${c.o.map((o,i)=>`<button class="opt ${c.hit!==null?(o===q.a?'good':i===c.hit?'bad':''):''}" data-a="ans" data-i="${i}" ${c.hit!==null?'disabled':''}>${esc(o)}<span>${c.hit===null?'':o===q.a?'✓':i===c.hit?'✗':''}</span></button>`).join('')}</div>
 ${blz?'':`<div class="row sp" style="min-height:48px">${c.hit===null?'':`<button class="link" data-a="flag">${D.flags.includes(q.id)?'Flagged':'Looks wrong?'}</button>${B('next','Next')}`}</div>`}</div>`};
 function clock(){clearInterval(tick);let last=Date.now();tick=setInterval(()=>{if(S.v!=='quiz')return clearInterval(tick);const n=Date.now();S.left-=Math.min(1,(n-last)/1000);last=n;if(S.left<=0){finish();return}const c=$('#clock');if(c){c.textContent=Math.ceil(S.left)+' s';$('#fill').style.width=S.left/90*100+'%'}},200)}
@@ -82,10 +82,10 @@ function readCode(t){const m=/c-([0-9a-z]{1,4})-((?:[a-z][0-9a-z]{2}){10})(?![0-
 V.vs=()=>`${top('Challenge')}<div class="card"><h2>Someone scored ${S.c.vs}</h2><p>Same ten questions, no clock. Easy is worth 100, medium 150, hard 200, and a streak adds a bonus.</p>${B('playvs','Beat that')}</div>`;
 // ---------- pass and play
 const LV=['Go easy','Normal','Tough'];
-V.party=()=>{const P=D.players;return `${top('Pass and play')}<div class="card"><h2>Who’s playing?</h2><p>Everyone picks their own topics and level. Each turn is two from your favourites and one wildcard, and every right answer is worth one point, so it stays fair.</p>
+V.party=()=>{const P=D.players;return `${top('Pass and play')}<div class="card"><h2>Who’s playing?</h2><p>Everyone picks their own topics and level. Each turn is three questions, and every right answer is worth one point. For a duel on one topic, give everyone the same favourite and switch wildcards off.</p>
 ${P.map((p,i)=>`<div class="pl"><div class="row"><span class="num">${i+1}</span><input type="text" id="n${i}" data-n="${i}" maxlength="14" value="${esc(p.name)}" aria-label="Name of player ${i+1}">${P.length>2?`<button class="link" data-a="rm" data-i="${i}">Remove</button>`:''}</div>
 <div class="chips">${LV.map((l,j)=>`<button class="chip" data-a="lvl" data-i="${i}" data-j="${j}" aria-pressed="${p.lvl===j}">${l}</button>`).join('')}</div><p class="soft">Favourite topics${p.fav.length?'':' (none picked: anything goes)'}</p>${chips(p.fav,'fav',`data-i="${i}"`)}</div>`).join('')}
-${P.length<6?B('add','Add a player','alt'):''}<div class="row sp"><b>Rounds</b><div class="chips">${[2,3,5].map(r=>`<button class="chip" data-a="rounds" data-j="${r}" aria-pressed="${(D.rounds||3)===r}">${r}</button>`).join('')}</div></div>${B('deal','Start')}</div>`};
+${P.length<6?B('add','Add a player','alt'):''}<div class="row sp"><b>Rounds</b><div class="chips">${[2,3,5].map(r=>`<button class="chip" data-a="rounds" data-j="${r}" aria-pressed="${(D.rounds||3)===r}">${r}</button>`).join('')}</div></div><div class="row sp"><b>Wildcard questions</b><button class="chip" data-a="wild" aria-pressed="${D.wild!==false}">${D.wild!==false?'On':'Off'}</button></div>${B('deal','Start')}</div>`};
 V.pass=()=>{const p=S.g.players[S.g.turn];return `${top(`Round ${S.g.round} of ${S.g.rounds}`)}<div class="card"><p>Pass the phone to</p><h2 style="font-size:46px">${esc(p.name)}</h2>${board(S.g.players)}${B('turn','I’m ready')}</div>`};
 const board=P=>{const m=Math.max(1,...P.map(p=>p.score));return `<div class="stack">${P.map(p=>`<div><div class="row sp"><b>${esc(p.name)}</b><b>${p.score}</b></div><div class="bar"><i style="width:${p.score/m*100}%"></i></div></div>`).join('')}</div>`};
 V.pend=()=>{const P=[...S.players].sort((a,b)=>b.score-a.score),w=P.filter(p=>p.score===P[0].score);return `${top('Final score')}<div class="card"><h2>${w.length>1?'A tie: '+w.map(p=>esc(p.name)).join(' and '):esc(w[0].name)+' wins!'}</h2>${board(P)}${B('deal','Rematch')}${B('party','Change players','alt')}</div>`};
@@ -141,8 +141,8 @@ accept:()=>{const c=readCode($('#code').value);c?go({v:'vs',c}):toast('I can’t
 playvs:()=>{const c=S.c;start('ten',c.ids);S.vs=c.vs},
 party:()=>{if(!D.players)D.players=[{name:'Player 1',lvl:1,fav:[]},{name:'Player 2',lvl:1,fav:[]}];go({v:'party'})},
 add:()=>{D.players.push({name:'Player '+(D.players.length+1),lvl:1,fav:[]});save();draw()},rm:d=>{D.players.splice(+d.i,1);save();draw()},
-lvl:d=>{D.players[d.i].lvl=+d.j;save();draw()},fav:d=>{const p=D.players[d.i];p.fav=p.fav.includes(d.k)?p.fav.filter(x=>x!==d.k):[...p.fav,d.k];save();draw()},rounds:d=>{D.rounds=+d.j;save();draw()},
-deal:()=>{go({v:'pass',g:{v:'quiz',mode:'party',players:D.players.map((p,i)=>({...p,name:p.name.trim()||'Player '+(i+1),score:0,log:[]})),turn:0,round:1,rounds:D.rounds||3,k:0,used:[]}})},
+lvl:d=>{D.players[d.i].lvl=+d.j;save();draw()},fav:d=>{const p=D.players[d.i];p.fav=p.fav.includes(d.k)?p.fav.filter(x=>x!==d.k):[...p.fav,d.k];save();draw()},rounds:d=>{D.rounds=+d.j;save();draw()},wild:()=>{D.wild=D.wild===false;save();draw()},
+deal:()=>{go({v:'pass',g:{v:'quiz',mode:'party',players:D.players.map((p,i)=>({...p,name:p.name.trim()||'Player '+(i+1),score:0,log:[]})),turn:0,round:1,rounds:D.rounds||3,wild:D.wild!==false,k:0,used:[]}})},
 turn:()=>{const g=S.g;nextQ(g);go(g)},
 ev:d=>{const e=+d.e;S.got=S.got.includes(e)?S.got.filter(x=>x!==e):[...S.got,e];draw()},
 tcheck:()=>{const s=[...S.ev].sort((a,b)=>EVENTS[a].y-EVENTS[b].y);S.ok=s.filter((e,i)=>S.got[i]===e).length;report('timeline',S.ok+' of 5',s.map(e=>EVENTS[e].y).join(' '));if(S.ok===5){S.run++;best('time',S.run)}draw()},tnext:()=>newTime(S.ok===5?S.run:0),
@@ -159,7 +159,7 @@ function draw(){app.innerHTML=V[S.v]()}
 app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b.dataset)});
 app.addEventListener('input',e=>{const n=e.target.dataset.n;if(n!==undefined){D.players[n].name=e.target.value;save()}if(e.target.id==='code')S.t=e.target.value;if(e.target.id==='pname')S.pn=e.target.value;if(e.target.id==='ptext')S.pt=e.target.value});
 addEventListener('keydown',e=>{if(S.v!=='word'||S.over||e.ctrlKey||e.metaKey)return;if(/^[a-z]$/i.test(e.key))type(e.key.toLowerCase());else if(e.key==='Backspace')A.del();else if(e.key==='Enter'&&!e.target.closest('button'))guess()});
-const hash=()=>{const c=readCode(location.hash);if(c){go({v:'vs',c});return true}};
+const hash=()=>{const t=/^#t-([a-z])$/.exec(location.hash);if(t&&BY[t[1]]){D.topics=[t[1]];save();history.replaceState(null,'',location.pathname);go({v:'trivia'});return true}const c=readCode(location.hash);if(c){go({v:'vs',c});return true}};
 addEventListener('hashchange',hash);
 const boot=d=>{if(d&&d.S&&V[d.S.v]){S=d.S;draw();if(S.v==='quiz'&&S.mode==='blitz'){if(S.cur.hit!==null)nextQ(S);draw();clock()}}else if(!hash())A.home();flush()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({S}));hot?.ready?hot.ready(boot):boot(hot?.data);

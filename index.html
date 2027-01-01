@@ -36,18 +36,18 @@ input[type=text],textarea{width:100%;border:2px solid var(--line);border-radius:
 .bar{height:10px;border-radius:5px;background:#dfe4f3;overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.tile{border:0;border-radius:16px;background:var(--gold);font:800 29px/1 "Baloo 2",sans-serif;min-height:66px;box-shadow:0 4px 0 #c98a14}.tile.on,.op.on{background:var(--cloth);color:#fff;box-shadow:none}.tile:disabled{visibility:hidden}
 .ops{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.op{border:0;border-radius:14px;background:#e4e8f7;font:800 28px/1 "Baloo 2",sans-serif;min-height:54px}
-.grid{display:grid;grid-template-columns:repeat(5,minmax(0,52px));gap:6px;justify-content:center}.cell{aspect-ratio:1;border:2px solid var(--line);border-radius:12px;display:grid;place-items:center;font:800 27px/1 "Baloo 2",sans-serif;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,min(52px,6.6vh)));gap:5px;justify-content:center}.cell{aspect-ratio:1;border:2px solid var(--line);border-radius:12px;display:grid;place-items:center;font:800 27px/1 "Baloo 2",sans-serif;background:#fff}
 .c2{background:var(--ok);border-color:var(--ok);color:#fff}.c1{background:var(--gold);border-color:var(--gold);border-radius:50%}.c0{background:#d9dcE8;border-color:#d9dce8;color:#4c5680}
 .kb{display:flex;flex-direction:column;gap:6px;margin:0 -10px}.kb div{display:flex;gap:4px;justify-content:center}.kb button{flex:1;max-width:44px;border:0;border-radius:8px;background:#e4e8f7;font-weight:800;padding:0;min-height:48px;font-size:17px}.kb .wide{flex:1.7;max-width:72px;font-size:14px}.kb .c2{background:var(--ok)}.kb .c1{background:var(--gold)}.kb .c0{background:#a9afc8}
 .pl{border-bottom:2px solid var(--line);padding-bottom:14px;display:flex;flex-direction:column;gap:9px}.num{width:34px;height:34px;border-radius:50%;background:var(--cloth);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
 .pl .row input{flex:1;width:0}.nl .chip{padding:6px 10px}.link{flex:none;background:none;border:0;text-decoration:underline;font-weight:700;color:var(--soft);padding:0 6px}
-#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px;font-weight:700;max-width:90vw;border:2px solid #fff}#toast:empty{display:none}
+#toast{position:fixed;left:50%;top:70px;pointer-events:none;text-align:center;width:max-content;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px;font-weight:700;max-width:90vw;border:2px solid #fff}#toast:empty{display:none}
 </style>
 <main id="app"></main><div id="toast" role="status"></div>
 <script>const PACKS=[];function PACK(p){PACKS.push(p)}</script>
 <script src="packs/earth.js"></script><script src="packs/ocean.js"></script><script src="packs/sa.js"></script>
 <script src="packs/tech.js"></script><script src="packs/books.js"></script><script src="packs/ent.js"></script>
 <script src="packs/history.js"></script><script src="packs/sport.js"></script><script src="packs/world.js"></script><script src="packs/potter.js"></script>
-<script src="puzzles.js"></script><script src="game.js"></script>
+<script src="puzzles.js"></script><script src="words.js"></script><script src="game.js"></script>
 <script>if("serviceWorker"in navigator&&/github\.io$|^localhost$/.test(location.hostname)){const had=navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&document.querySelector(".tin"))location.reload()});navigator.serviceWorker.register("sw.js").catch(()=>{})}</script>
 </body></html>

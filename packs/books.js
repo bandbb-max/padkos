@@ -33,4 +33,44 @@ PACK({id:'b',name:'Books and print',q:`
 3|A recto page is on which side of an open book?|Right|Left|Top|Either
 3|What is the first novel in the "Discworld" series?|The Colour of Magic|Mort|Guards! Guards!|Wyrd Sisters
 3|In gravure printing, the image sits where on the cylinder?|In recessed cells|On a raised surface|Level with the surface|On a mesh stencil
+1|Who wrote "The Lion, the Witch and the Wardrobe"?|CS Lewis|JRR Tolkien|Philip Pullman|Enid Blyton
+1|Which bear comes from deepest, darkest Peru?|Paddington|Winnie-the-Pooh|Baloo|Rupert
+1|In which book would you find the Cheshire Cat?|Alice's Adventures in Wonderland|Peter Pan|The Jungle Book|Wind in the Willows
+1|Who wrote "Charlie and the Chocolate Factory"?|Roald Dahl|David Walliams|Dr Seuss|Judith Kerr
+1|What is the name of the boy who never grows up?|Peter Pan|Tom Sawyer|Oliver Twist|Christopher Robin
+1|Who wrote "The Cat in the Hat"?|Dr Seuss|Eric Carle|Beatrix Potter|Maurice Sendak
+2|Who wrote "Jane Eyre"?|Charlotte Bronte|Emily Bronte|Anne Bronte|Jane Austen
+2|Who wrote "Wuthering Heights"?|Emily Bronte|Charlotte Bronte|Thomas Hardy|George Eliot
+2|Who wrote "The Great Gatsby"?|F Scott Fitzgerald|Ernest Hemingway|John Steinbeck|William Faulkner
+2|Who wrote "To Kill a Mockingbird"?|Harper Lee|Truman Capote|Toni Morrison|Flannery O'Connor
+2|Who wrote "War and Peace"?|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Ivan Turgenev
+2|Who wrote "Crime and Punishment"?|Fyodor Dostoevsky|Leo Tolstoy|Nikolai Gogol|Maxim Gorky
+2|Who wrote "Don Quixote"?|Miguel de Cervantes|Lope de Vega|Dante Alighieri|Victor Hugo
+2|Who wrote "Les Miserables"?|Victor Hugo|Alexandre Dumas|Emile Zola|Gustave Flaubert
+2|Who wrote "The Three Musketeers"?|Alexandre Dumas|Victor Hugo|Jules Verne|Honore de Balzac
+2|Who wrote "Twenty Thousand Leagues Under the Sea"?|Jules Verne|HG Wells|Herman Melville|Robert Louis Stevenson
+2|Who wrote "Treasure Island"?|Robert Louis Stevenson|Daniel Defoe|Joseph Conrad|Rudyard Kipling
+2|Who wrote "The War of the Worlds"?|HG Wells|Jules Verne|Aldous Huxley|Arthur C Clarke
+2|Who wrote "Brave New World"?|Aldous Huxley|George Orwell|Ray Bradbury|Anthony Burgess
+2|In which fictional land is "The Lord of the Rings" mainly set?|Middle-earth|Narnia|Earthsea|Westeros
+2|Which Shakespeare play features the witches and a Scottish king?|Macbeth|Hamlet|King Lear|Othello
+2|In which city is "Romeo and Juliet" mostly set?|Verona|Venice|Padua|Rome
+2|Who created the detective Precious Ramotswe of Botswana?|Alexander McCall Smith|Deon Meyer|Wilbur Smith|Bryce Courtenay
+2|Who wrote "The Power of One"?|Bryce Courtenay|Wilbur Smith|Alan Paton|Andre Brink
+2|Who wrote "When the Lion Feeds"?|Wilbur Smith|Bryce Courtenay|Laurens van der Post|H Rider Haggard
+3|Who wrote "King Solomon's Mines"?|H Rider Haggard|Rudyard Kipling|John Buchan|Arthur Conan Doyle
+3|Who wrote "The Story of an African Farm"?|Olive Schreiner|Nadine Gordimer|Bessie Head|Doris Lessing
+3|Who wrote "A Question of Power"?|Bessie Head|Olive Schreiner|Miriam Tlali|Zoe Wicomb
+3|Which South African wrote "Fiela's Child"?|Dalene Matthee|Marlene van Niekerk|Ingrid Jonker|Elsa Joubert
+3|Which South African wrote "Triomf"?|Marlene van Niekerk|Dalene Matthee|Antjie Krog|Deon Meyer
+3|Who wrote "Born a Crime"?|Trevor Noah|Zakes Mda|Niq Mhlongo|Sisonke Msimang
+3|What does a serif refer to in type?|Small stroke at a letter's end|The dot above an i|The slope of an italic|The hole inside an o
+3|What is the enclosed space inside letters such as "o" and "e" called?|Counter|Bowl|Stem|Spine
+3|A book size made by folding a sheet three times into eight leaves is called what?|Octavo|Quarto|Folio|Duodecimo
+3|What is paper weight usually measured in outside North America?|Grams per square metre|Grams per sheet|Kilograms per ream|Microns per page
+3|Which Nobel Prize winner wrote "The Old Man and the Sea"?|Ernest Hemingway|John Steinbeck|William Golding|Saul Bellow
+3|Who wrote "Lord of the Flies"?|William Golding|Graham Greene|Evelyn Waugh|Nevil Shute
+3|Which typeface was commissioned by a London newspaper in 1931?|Times New Roman|Garamond|Helvetica|Baskerville
+3|What was the original language of "The Diary of a Young Girl" by Anne Frank?|Dutch|German|Yiddish|English
+3|Who printed the first book in the English language, in the 1470s?|William Caxton|Wynkyn de Worde|Johannes Gutenberg|Aldus Manutius
 `});

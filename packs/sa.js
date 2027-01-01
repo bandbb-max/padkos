@@ -33,4 +33,44 @@ PACK({id:'s',name:'South Africa',q:`
 3|In which year did the Union of South Africa come into being?|1910|1902|1948|1961
 3|Which Portuguese navigator rounded the Cape in 1488?|Bartolomeu Dias|Vasco da Gama|Ferdinand Magellan|Pedro Cabral
 3|What was the first name given to the settlement that became Durban?|Port Natal|Port Elizabeth|Port Shepstone|Port St Johns
+1|What is the Afrikaans word for a barbecue?|Braai|Potjie|Kuier|Lekker
+1|How many colours are on the South African flag?|Six|Four|Five|Seven
+1|Which animals make up the Big Five besides lion, leopard and elephant?|Buffalo and rhino|Hippo and giraffe|Rhino and cheetah|Buffalo and zebra
+1|Which city is known as Jozi or Egoli?|Johannesburg|Durban|Pretoria|Gqeberha
+1|What is the currency of South Africa?|Rand|Pula|Dollar|Kwacha
+1|Which national park is on the border with Mozambique?|Kruger|Addo|Karoo|Mokala
+2|Which city was previously called Port Elizabeth?|Gqeberha|Makhanda|Kariega|Mthatha
+2|Grahamstown was renamed what?|Makhanda|Gqeberha|Polokwane|Mbombela
+2|Nelspruit was renamed what?|Mbombela|Polokwane|Musina|Emalahleni
+2|Pietersburg was renamed what?|Polokwane|Mbombela|Makhado|Mokopane
+2|Which city is known as the Jacaranda City?|Pretoria|Bloemfontein|Kimberley|Durban
+2|Which town has the famous Big Hole?|Kimberley|Cullinan|Barberton|Upington
+2|Which province is the smallest by area?|Gauteng|Mpumalanga|KwaZulu-Natal|Limpopo
+2|Which province is the largest by area?|Northern Cape|Eastern Cape|Free State|Limpopo
+2|Who became president after Nelson Mandela?|Thabo Mbeki|Jacob Zuma|Kgalema Motlanthe|FW de Klerk
+2|Which holiday falls on 27 April?|Freedom Day|Workers' Day|Human Rights Day|Heritage Day
+2|Which holiday falls on 24 September?|Heritage Day|Youth Day|Women's Day|Day of Reconciliation
+2|Which holiday falls on 9 August?|Women's Day|Youth Day|Freedom Day|Heritage Day
+2|The 1956 women's march to the Union Buildings protested against what?|Pass laws|Bantu Education|Mine wages|Forced removals
+2|Who designed the Union Buildings?|Herbert Baker|Gerard Moerdijk|Norman Eaton|John Parker
+2|Which Cape Town neighbourhood was cleared under apartheid and is remembered in a museum?|District Six|Bo-Kaap|Woodstock|Langa
+2|Cape Town's brightly painted Bo-Kaap is linked to which community?|Cape Malay|Huguenot|Xhosa|Portuguese
+2|Which dish is spiced mince baked with an egg topping?|Bobotie|Waterblommetjiebredie|Samp and beans|Vetkoek
+2|Which mountain range runs along the edge of Lesotho?|Drakensberg|Cederberg|Swartberg|Waterberg
+2|Which plant kingdom, the smallest in the world, is found in the Western Cape?|Cape Floral Kingdom|Boreal Kingdom|Paleotropical Kingdom|Antarctic Kingdom
+2|Fynbos is best described as what?|Shrubland|Rainforest|Grassland|Swamp
+3|What does South Africa's national motto mean in English?|Diverse people unite|Strength through work|Land of our hope|Freedom for everyone
+3|Which fossil hominin was found in the Rising Star cave?|Homo naledi|Homo habilis|Paranthropus robustus|Homo floresiensis
+3|The Taung Child was described in 1925 by whom?|Raymond Dart|Robert Broom|Phillip Tobias|Lee Berger
+3|Who wrote the hymn Nkosi Sikelel' iAfrika?|Enoch Sontonga|John Dube|Solomon Linda|Sol Plaatje
+3|Who composed the song Mbube, known later as The Lion Sleeps Tonight?|Solomon Linda|Enoch Sontonga|Joseph Shabalala|Johnny Clegg
+3|Who was the first president of the organisation that became the ANC?|John Dube|Albert Luthuli|Sol Plaatje|Oliver Tambo
+3|In which year was the organisation that became the ANC founded?|1912|1902|1923|1948
+3|In which township were 69 protesters killed in March 1960?|Sharpeville|Boipatong|Alexandra|Gugulethu
+3|In which city is the National Women's Memorial, honouring those who died in the camps of the 1899-1902 war?|Bloemfontein|Pretoria|Kimberley|Pietermaritzburg
+3|Which bird appears on the South African coat of arms?|Secretary bird|Blue crane|Fish eagle|Ostrich
+3|Which pass between Prince Albert and Oudtshoorn is a national monument?|Swartberg Pass|Sani Pass|Chapman's Peak|Huisrivier Pass
+3|Sani Pass leads from KwaZulu-Natal into which country?|Lesotho|Eswatini|Mozambique|Zimbabwe
+3|Which of these passes was built by Thomas Bain?|Swartberg Pass|Sir Lowry's Pass|Du Toitskloof Pass|Franschhoek Pass
+3|Mapungubwe lies near the meeting of the Limpopo and which river?|Shashe|Olifants|Komati|Vaal
 `});

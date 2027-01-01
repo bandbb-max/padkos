@@ -55,4 +55,52 @@ PACK({id:'w',name:'Harry Potter',q:`
 3|What was the prize money for winning the Triwizard Tournament?|1,000 Galleons|500 Galleons|2,000 Galleons|10,000 Galleons
 3|Which of these is one of Albus Dumbledore's middle names?|Brian|Bernard|Basil|Barnaby
 3|What was the Slytherin password when Harry and Ron sneaked in?|Pure-blood|Parselmouth|Basilisk|Serpent's tongue
+2|Who teaches Herbology at Hogwarts?|Professor Sprout|Professor Sinistra|Professor Vector|Professor Trelawney
+2|Who teaches Divination in Harry's third year?|Professor Trelawney|Professor Burbage|Professor Vector|Firenze
+2|What is Crookshanks?|Hermione's cat|Hagrid's dog|Neville's toad|Ron's owl
+2|What is the name of Neville's toad?|Trevor|Norbert|Errol|Horace
+2|What does Dumbledore's Deluminator do?|Takes light from lamps|Stops time|Opens any lock|Finds Horcruxes
+2|What is the name of Dumbledore's phoenix?|Fawkes|Buckbeak|Fang|Hedwig
+2|Who was the Prisoner of Azkaban in the third book's title?|Sirius Black|Remus Lupin|Peter Pettigrew|Barty Crouch
+2|Which professor is a werewolf?|Remus Lupin|Gilderoy Lockhart|Quirinus Quirrell|Horace Slughorn
+2|Who is Harry's godfather?|Sirius Black|Remus Lupin|Arthur Weasley|Rubeus Hagrid
+2|What device does Hermione use to attend extra classes in her third year?|Time-Turner|Pensieve|Portkey|Remembrall
+2|What shop sells Harry his first wand?|Ollivanders|Flourish and Blotts|Borgin and Burkes|Eeylops
+2|What does Professor McGonagall turn into?|A cat|An owl|A dog|A raven
+2|What animal form does Peter Pettigrew take?|Rat|Mouse|Ferret|Toad
+2|What is Rita Skeeter's Animagus form?|Beetle|Moth|Wasp|Spider
+3|What is the full name of the Hogwarts caretaker?|Argus Filch|Amos Filch|Angus Filch|Arthur Filch
+3|What is the name of Filch's cat?|Mrs Norris|Mrs Figg|Crookshanks|Mr Tibbles
+3|What was the first Horcrux Harry destroyed?|Riddle's diary|The locket|The ring|The cup
+3|Which item was the Horcrux linked to Ravenclaw?|Diadem|Cup|Locket|Ring
+3|Which item was the Horcrux linked to Hufflepuff?|Cup|Diadem|Ring|Locket
+3|Which of these was not turned into a Horcrux?|Sword of Gryffindor|Hufflepuff's cup|Marvolo Gaunt's ring|Slytherin's locket
+3|What is the core of Hermione's first wand?|Dragon heartstring|Unicorn hair|Phoenix feather|Veela hair
+3|What was the core of Ron's first wand of his own, bought after his brother's broke?|Unicorn hair|Phoenix feather|Dragon heartstring|Kneazle hair
+3|What wood is the Elder Wand made of?|Elder|Holly|Oak|Ash
+3|What is the core of the Elder Wand?|Thestral tail hair|Phoenix feather|Dragon heartstring|Unicorn hair
+3|What is the name of the pub where Dumbledore's Army is formed?|Hog's Head|Three Broomsticks|Leaky Cauldron|White Wyvern
+3|Who betrays Dumbledore's Army to Umbridge?|Marietta Edgecombe|Cho Chang|Zacharias Smith|Pansy Parkinson
+3|Who gives Harry the Marauder's Map?|Fred and George|Sirius Black|Remus Lupin|Dumbledore
+3|Who is Sirius Black's brother who stole a Horcrux?|Regulus|Rabastan|Rodolphus|Rufus
+3|What is the name of Dumbledore's brother?|Aberforth|Aethelred|Ambrose|Alphard
+3|Which Weasley brother works with dragons in Romania?|Charlie|Bill|Percy|George
+3|Which Weasley brother works for Gringotts as a curse-breaker?|Bill|Charlie|Percy|Fred
+3|What is Fleur Delacour's sister called?|Gabrielle|Genevieve|Apolline|Celestine
+3|What did Harry use to breathe underwater in the second task?|Gillyweed|A Bubble-Head Charm|Felix Felicis|A Time-Turner
+3|Who gives Harry the gillyweed?|Dobby|Neville|Hagrid|Moaning Myrtle
+3|Which Ministry department holds the veil that Sirius falls through?|Department of Mysteries|Department of Magical Games|Auror Office|Wizengamot Administration
+3|Destination, Determination and what else make up the three Ds of Apparition?|Deliberation|Dedication|Direction|Discipline
+3|At what age can a wizard sit the Apparition test?|17|16|18|21
+3|What did Dumbledore leave Ron in his will?|The Deluminator|The Golden Snitch|The sword of Gryffindor|A copy of Beedle the Bard
+3|What did Dumbledore leave Hermione in his will?|The Tales of Beedle the Bard|The Deluminator|A Time-Turner|The Snitch
+3|Which brother received the Invisibility Cloak in the tale of the three brothers?|Ignotus|Antioch|Cadmus|Cygnus
+3|What is the name of Voldemort's grandfather on his mother's side?|Marvolo Gaunt|Morfin Gaunt|Corvinus Gaunt|Salazar Gaunt
+3|Who was the half-giant headmistress of Beauxbatons?|Olympe Maxime|Apolline Delacour|Poppy Pomfrey|Dolores Umbridge
+3|What is the name of the Hogwarts hospital wing's matron?|Poppy Pomfrey|Pomona Sprout|Irma Pince|Rolanda Hooch
+3|Who is the Hogwarts librarian?|Irma Pince|Poppy Pomfrey|Rolanda Hooch|Septima Vector
+3|What is the address of the Order's headquarters?|12 Grimmauld Place|4 Privet Drive|7 Spinner's End|13 Grimmauld Place
+3|Who was the first owner of the Elder Wand in the tale?|Antioch Peverell|Ignotus Peverell|Cadmus Peverell|Godric Gryffindor
+3|What potion does Harry win from Slughorn's first class?|Felix Felicis|Veritaserum|Polyjuice Potion|Draught of Living Death
+3|What does a bezoar come from?|A goat's stomach|A cow's heart|A toad's liver|A snake's skin
 `});
